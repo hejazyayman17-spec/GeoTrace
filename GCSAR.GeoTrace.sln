@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{9C33484B-05EC-4A05-9828-7665BF275466}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "netDxf", "lib\netDxf\netDxf.csproj", "{A6DC9D99-8903-408E-8C49-91030DF11A06}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{F2312A13-76D1-406D-BEAB-1409F892733F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GCSAR.GeoTrace.Core", "src\GCSAR.GeoTrace.Core\GCSAR.GeoTrace.Core.csproj", "{B164EB30-CCEA-4101-8D7F-18412881F2D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GCSAR.GeoTrace.Export", "src\GCSAR.GeoTrace.Export\GCSAR.GeoTrace.Export.csproj", "{52D05618-309D-4119-BDAF-136B9FEF47D3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{498935A9-B4FC-4408-8C37-6EC59062A6BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GCSAR.GeoTrace.Verify", "tests\GCSAR.GeoTrace.Verify\GCSAR.GeoTrace.Verify.csproj", "{70B78883-AC8F-48D6-833A-14F11B841BDB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GCSAR.GeoTrace.App", "src\GCSAR.GeoTrace.App\GCSAR.GeoTrace.App.csproj", "{C3A1F0D2-5B7E-4E21-9A64-7F2D8B9E1A30}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6DC9D99-8903-408E-8C49-91030DF11A06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6DC9D99-8903-408E-8C49-91030DF11A06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6DC9D99-8903-408E-8C49-91030DF11A06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6DC9D99-8903-408E-8C49-91030DF11A06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B164EB30-CCEA-4101-8D7F-18412881F2D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B164EB30-CCEA-4101-8D7F-18412881F2D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B164EB30-CCEA-4101-8D7F-18412881F2D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B164EB30-CCEA-4101-8D7F-18412881F2D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52D05618-309D-4119-BDAF-136B9FEF47D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52D05618-309D-4119-BDAF-136B9FEF47D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52D05618-309D-4119-BDAF-136B9FEF47D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52D05618-309D-4119-BDAF-136B9FEF47D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70B78883-AC8F-48D6-833A-14F11B841BDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70B78883-AC8F-48D6-833A-14F11B841BDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70B78883-AC8F-48D6-833A-14F11B841BDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70B78883-AC8F-48D6-833A-14F11B841BDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3A1F0D2-5B7E-4E21-9A64-7F2D8B9E1A30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3A1F0D2-5B7E-4E21-9A64-7F2D8B9E1A30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3A1F0D2-5B7E-4E21-9A64-7F2D8B9E1A30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3A1F0D2-5B7E-4E21-9A64-7F2D8B9E1A30}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C3A1F0D2-5B7E-4E21-9A64-7F2D8B9E1A30} = {F2312A13-76D1-406D-BEAB-1409F892733F}
+		{A6DC9D99-8903-408E-8C49-91030DF11A06} = {9C33484B-05EC-4A05-9828-7665BF275466}
+		{B164EB30-CCEA-4101-8D7F-18412881F2D1} = {F2312A13-76D1-406D-BEAB-1409F892733F}
+		{52D05618-309D-4119-BDAF-136B9FEF47D3} = {F2312A13-76D1-406D-BEAB-1409F892733F}
+		{70B78883-AC8F-48D6-833A-14F11B841BDB} = {498935A9-B4FC-4408-8C37-6EC59062A6BD}
+	EndGlobalSection
+EndGlobal

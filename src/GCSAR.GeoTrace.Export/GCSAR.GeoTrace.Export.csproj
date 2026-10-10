@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GCSAR.GeoTrace.Core\GCSAR.GeoTrace.Core.csproj" />
+    <!-- netDxf 3.0.1 (MIT) مضمّنة مصدريًا: لا تحتاج اتصالًا بـ NuGet -->
+    <ProjectReference Include="..\..\lib\netDxf\netDxf.csproj" />
+  </ItemGroup>
+</Project>

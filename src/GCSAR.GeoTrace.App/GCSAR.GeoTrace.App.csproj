@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GCSAR.GeoTrace</AssemblyName>
+    <RootNamespace>GCSAR.GeoTrace.App</RootNamespace>
+    <Version>0.2.0</Version>
+    <Company>GCSAR - Natural Resources Research</Company>
+    <Product>GCSAR GeoTrace</Product>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GCSAR.GeoTrace.Core\GCSAR.GeoTrace.Core.csproj" />
+    <ProjectReference Include="..\GCSAR.GeoTrace.Export\GCSAR.GeoTrace.Export.csproj" />
+  </ItemGroup>
+</Project>

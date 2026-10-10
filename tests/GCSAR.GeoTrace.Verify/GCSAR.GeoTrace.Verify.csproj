@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\GCSAR.GeoTrace.Core\GCSAR.GeoTrace.Core.csproj" />
+    <ProjectReference Include="..\..\src\GCSAR.GeoTrace.Export\GCSAR.GeoTrace.Export.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- قيم مرجعية مولّدة بمكتبة PROJ (pyproj) لمدن سورية في المناطق 36/37/38 -->
+    <None Include="ref_proj_syria.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
